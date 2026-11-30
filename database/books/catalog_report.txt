@@ -1,0 +1,86 @@
+======================================================================
+  BOOKLYST CATALOG VERIFICATION & CLEANING REPORT
+======================================================================
+Total records      : 1,50,000
+Records with issues: 8,400 (5.60%)
+
+ISBN Statistics:
+  - Valid ISBN-13  : 68,460 (45.64%)
+  - Valid ISBN-10  : 74,304 (49.54%)
+  - Missing ISBN   : 7,236 (4.82%)
+  - Invalid/Corrupt: 0 (0.00%)
+
+Columns removed    : avg_rating_10, popularity_count
+Cleaned CSV written: D:\myfiles\Programming\Web\projects\Booklyst\database\books\books_catalog_cleaned.csv
+
+----------------------------------------------------------------------
+  CORRUPT / INVALID ISBNS (all non-empty invalid entries)
+----------------------------------------------------------------------
+  No corrupt ISBNs found!
+
+----------------------------------------------------------------------
+  OTHER RECORD ISSUES BREAKDOWN
+----------------------------------------------------------------------
+    7236 occurrences : [isbn] missing ISBN
+    7236 occurrences : [isbn] missing / empty required field
+     957 occurrences : [publication_year] missing / empty required field
+     339 occurrences : [author_name] missing / empty required field
+
+----------------------------------------------------------------------
+  SAMPLE RECORD ISSUES (first 50)
+----------------------------------------------------------------------
+  Record #   169  book_id=169     [isbn]  missing ISBN
+  Record #   169  book_id=169     [isbn]  missing / empty required field
+  Record #   222  book_id=222     [isbn]  missing ISBN
+  Record #   222  book_id=222     [isbn]  missing / empty required field
+  Record #   289  book_id=289     [isbn]  missing ISBN
+  Record #   289  book_id=289     [isbn]  missing / empty required field
+  Record #   357  book_id=357     [author_name]  missing / empty required field
+  Record #   363  book_id=363     [isbn]  missing ISBN
+  Record #   363  book_id=363     [isbn]  missing / empty required field
+  Record #   435  book_id=435     [isbn]  missing ISBN
+  Record #   435  book_id=435     [isbn]  missing / empty required field
+  Record #   498  book_id=498     [isbn]  missing ISBN
+  Record #   498  book_id=498     [isbn]  missing / empty required field
+  Record #   505  book_id=505     [isbn]  missing ISBN
+  Record #   505  book_id=505     [isbn]  missing / empty required field
+  Record #   537  book_id=537     [isbn]  missing ISBN
+  Record #   537  book_id=537     [isbn]  missing / empty required field
+  Record #   569  book_id=569     [isbn]  missing ISBN
+  Record #   569  book_id=569     [isbn]  missing / empty required field
+  Record #   604  book_id=604     [isbn]  missing ISBN
+  Record #   604  book_id=604     [isbn]  missing / empty required field
+  Record #   607  book_id=607     [isbn]  missing ISBN
+  Record #   607  book_id=607     [isbn]  missing / empty required field
+  Record #   651  book_id=651     [isbn]  missing ISBN
+  Record #   651  book_id=651     [isbn]  missing / empty required field
+  Record #   764  book_id=764     [isbn]  missing ISBN
+  Record #   764  book_id=764     [isbn]  missing / empty required field
+  Record #   773  book_id=773     [isbn]  missing ISBN
+  Record #   773  book_id=773     [isbn]  missing / empty required field
+  Record #   803  book_id=803     [isbn]  missing ISBN
+  Record #   803  book_id=803     [isbn]  missing / empty required field
+  Record #   925  book_id=925     [isbn]  missing ISBN
+  Record #   925  book_id=925     [isbn]  missing / empty required field
+  Record #   959  book_id=959     [publication_year]  missing / empty required field
+  Record #   961  book_id=961     [isbn]  missing ISBN
+  Record #   961  book_id=961     [isbn]  missing / empty required field
+  Record #  1013  book_id=1013    [isbn]  missing ISBN
+  Record #  1013  book_id=1013    [isbn]  missing / empty required field
+  Record #  1051  book_id=1051    [isbn]  missing ISBN
+  Record #  1051  book_id=1051    [isbn]  missing / empty required field
+  Record #  1092  book_id=1092    [isbn]  missing ISBN
+  Record #  1092  book_id=1092    [isbn]  missing / empty required field
+  Record #  1099  book_id=1099    [isbn]  missing ISBN
+  Record #  1099  book_id=1099    [isbn]  missing / empty required field
+  Record #  1141  book_id=1141    [isbn]  missing ISBN
+  Record #  1141  book_id=1141    [isbn]  missing / empty required field
+  Record #  1146  book_id=1146    [isbn]  missing ISBN
+  Record #  1146  book_id=1146    [isbn]  missing / empty required field
+  Record #  1159  book_id=1159    [publication_year]  missing / empty required field
+  Record #  1209  book_id=1209    [isbn]  missing ISBN
+  ... and 15718 more issues.
+
+======================================================================
+END OF REPORT
+======================================================================
